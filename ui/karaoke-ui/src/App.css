@@ -1,0 +1,54 @@
+.container-fluid {
+    padding-right:0;
+    padding-left:0;
+    margin-right:auto;
+    margin-left:auto
+ }
+ .form-switch .form-check-input {
+  width: 3.5em; /* Adjust as needed */
+  height: 1.5em; /* Adjust as needed */
+  padding-right: 1em;
+  padding-top: 1em;
+
+
+  /* You might also need to adjust other properties like padding,
+     border-radius, or transform for the thumb if you significantly change the size. */
+}
+
+/* Example for a larger switch */
+.form-switch.form-switch-lg .form-check-input {
+  width: 5em;
+  height: 2.5em;
+}
+
+.fixed-width-btn {
+  width: 80px !important; /* Adjust the pixel value as needed */
+}
+
+ .fixed-bottom-element {
+        position: fixed;
+        bottom: 0;
+        left: 0; /* Optional: ensures it spans the full width */
+        right: 0; /* Optional: ensures it spans the full width */
+        width: 100%; /* Optional: ensures it spans the full width */
+        text-align:end;
+        z-index: 1030; /* Optional: adjust z-index to ensure it's above other content */
+    }
+
+  .custom-button-height {
+  height: 80px;
+  padding: 15px 25px; /* Adjust padding to maintain visual balance */
+}
+
+.completed-item {
+          text-decoration: line-through;
+        }
+
+.disabled-row {
+      opacity: 0.4; /* Example: Reduce opacity */
+      color: #ccc;  /* Example: Grey out text */
+      text-decoration: 'line-through';
+}
+.outline {
+  border: 1px #fff;
+}
